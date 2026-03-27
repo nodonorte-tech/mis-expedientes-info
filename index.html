@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Mis Expedientes IPS</title>
+    <style>
+        :root {
+            --primary-color: #00BF9B; /* Azul profundo profesional */
+            --secondary-color: #B8F3E6  ;
+            --text-color: #00382F;
+            --accent-color: #00BF9B;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 800px;
+            background: white;
+            padding: 40px;
+            margin: 40px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        h2 {
+            color: var(--accent-color);
+            margin-top: 25px;
+            font-size: 1.4rem;
+        }
+        .update-date {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .important-box {
+            background-color: #e3f2fd;
+            border-left: 5px solid var(--primary-color);
+            padding: 15px;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.85rem;
+            text-align: center;
+            color: #95a5a6;
+        }
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Política de Privacidad</h1>
+            <p class="update-date">Última actualización: 27 de marzo de 2026</p>
+        </header>
+
+        <section>
+            <p>En <strong>Nodo Norte&reg;</strong>, valoramos tu privacidad. Esta política describe cómo manejamos la información en la aplicación móvil <strong>Mis Expedientes IPS</strong>.</p>
+        </section>
+
+        <section>
+            <h2>1. Información que Recolectamos</h2>
+            <p>Nuestra aplicación está diseñada para funcionar sin recolectar ni almacenar información personal en servidores externos gestionados por nosotros.</p>
+            <ul>
+                <li><strong>Permiso de Cámara:</strong> La aplicación solicita acceso a la cámara únicamente para permitir el escaneo de códigos QR. Las imágenes capturadas se procesan en tiempo real en el dispositivo y <strong>no se almacenan ni se transmiten</strong> a ningún servidor externo.</li>
+                <li><strong>Datos del Formulario:</strong> Los datos que ingresas (Nro. de Expediente, DNI, Año) se utilizan exclusivamente para realizar consultas técnicas al portal oficial del IPS.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>2. Almacenamiento de Datos</h2>
+            <p>Toda la información de tus expedientes y afiliados se almacena localmente en tu dispositivo utilizando una base de datos segura y cifrada (SQLCipher con AES-256).</p>
+            <ul>
+                <li><strong>Nodo Norte</strong> no tiene acceso a estos datos.</li>
+                <li>Tú tienes el control total para exportar o eliminar esta información en cualquier momento desde la sección de Ajustes.</li>
+            </ul>
+        </section>
+
+        <div class="important-box">
+            Los datos guardados <strong>NO se comparten con terceros</strong>. La aplicación no incluye rastreadores publicitarios ni analíticas que identifiquen al usuario.
+        </div>
+
+        <section>
+            <h2>3. Servicios de Terceros</h2>
+            <p>La aplicación utiliza los siguientes servicios para su funcionamiento técnico:</p>
+            <ul>
+                <li><strong>Google ML Kit:</strong> Para el procesamiento local del escaneo de códigos QR.</li>
+                <li><strong>Portal IPS:</strong> La app actúa como un cliente técnico que consulta el portal oficial del Instituto de Previsión Social (IPS).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Seguridad</h2>
+            <p>Implementamos medidas tecnológicas de seguridad para proteger tus datos contra el acceso no autorizado, incluyendo el cifrado de la base de datos local y el uso de protocolos seguros para la comunicación con el portal externo.</p>
+        </section>
+
+        <section>
+            <h2>5. Contacto</h2>
+            <p>Si tienes preguntas sobre esta política, puedes contactarnos en:</p>
+            <p>
+                <strong>Correo electrónico:</strong> <a href="mailto:nodonorte.tech@gmail.com">nodonorte.tech@gmail.com</a><br>
+                <strong>Desarrollador:</strong> Nodo Norte&reg;
+            </p>
+        </section>
+
+        <footer>
+            <p>Esta aplicación no es una aplicación oficial del IPS, sino una herramienta de gestión personal.<br>
+            &copy; 2026 Nodo Norte&reg;. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
